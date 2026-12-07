@@ -661,3 +661,118 @@ footer span { color: var(--accent); }
   opacity: 1;
   transform: translateY(0);
 }
+
+/* ===== PROYECTO DESTACADO (cliente real) ===== */
+.project-card.featured {
+  grid-column: 1 / -1;
+  border-color: rgba(59,130,246,0.4);
+  background: linear-gradient(135deg, rgba(59,130,246,0.08), rgba(139,92,246,0.06)), var(--bg-card);
+}
+.project-card.featured::before { transform: scaleX(1); }
+.project-card.featured:hover {
+  background: linear-gradient(135deg, rgba(59,130,246,0.12), rgba(139,92,246,0.09)), var(--bg-card-hover);
+}
+.project-card.featured p { max-width: 72ch; }
+.project-card-top {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.project-card-top .project-icon { margin-bottom: 0; }
+.project-badge {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--success);
+  background: rgba(16,185,129,0.1);
+  border: 1px solid rgba(16,185,129,0.35);
+  border-radius: 20px;
+  padding: 0.2rem 0.7rem;
+}
+.project-links {
+  display: flex; align-items: center; flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+/* ===== CASO DE ESTUDIO ===== */
+.case-header { padding-top: 8rem; }
+.case-header h1 {
+  font-size: clamp(1.9rem, 5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+.case-intro {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  max-width: 70ch;
+  margin-bottom: 2rem;
+}
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.case-fact {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.case-fact-label {
+  display: block;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.3rem;
+}
+.case-fact-value { font-size: 0.92rem; font-weight: 600; color: var(--text-primary); }
+.case-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.case-section h2 { font-size: 1.6rem; }
+.case-section h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-light);
+  margin: 1.5rem 0 0.6rem;
+}
+.case-text, .case-list li {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+.case-text { max-width: 75ch; }
+.case-text + .case-text { margin-top: 0.8rem; }
+.case-text strong, .case-list strong { color: var(--text-primary); }
+.case-list { list-style: none; max-width: 80ch; }
+.case-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.55rem;
+}
+.case-list li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+.case-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+.case-card h3 { margin-top: 0; }
+.case-tech-group { margin-bottom: 1rem; }
+.case-tech-group .case-fact-label { margin-bottom: 0.5rem; }
+.case-tech-group .tags { margin-bottom: 0; }
+
+/* Móvil: la insignia del hero y la nav del caso de estudio caben en pantallas estrechas */
+@media (max-width: 640px) {
+  .hero-badge { max-width: 100%; text-align: center; }
+  .case-header { padding-top: 6.5rem; }
+  .project-card.featured { padding: 1.5rem; }
+}

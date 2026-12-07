@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" href="../../favicon.png">
+
+  <title>Caso de estudio: LassMilMaravillas | Miguel López Rodríguez</title>
+  <meta name="description" content="Caso de estudio de la tienda online a medida de LassMilMaravillas: Java 25, Spring Boot 4, Spring Modulith, Angular 22 con SSR, PostgreSQL y Stripe. Proyecto completo como freelance con OndaDigital.">
+  <meta name="author" content="Miguel López Rodríguez">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://miike96.github.io/proyectos/lassmilmaravillas/">
+
+  <meta property="og:type"        content="article">
+  <meta property="og:url"         content="https://miike96.github.io/proyectos/lassmilmaravillas/">
+  <meta property="og:title"       content="Caso de estudio: tienda online de LassMilMaravillas">
+  <meta property="og:description" content="Tienda online a medida, pensada para el móvil, hecha de principio a fin como freelance con OndaDigital. Java · Spring Boot · Angular · PostgreSQL · Stripe.">
+  <meta property="og:image"       content="https://miike96.github.io/og-image.png">
+  <meta property="og:image:width"  content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale"      content="es_ES">
+  <meta property="og:site_name"   content="Miguel López · Portafolio">
+
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Caso de estudio: tienda online de LassMilMaravillas">
+  <meta name="twitter:description" content="Tienda online a medida, pensada para el móvil, hecha de principio a fin como freelance con OndaDigital.">
+  <meta name="twitter:image"       content="https://miike96.github.io/og-image.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <nav>
+    <a href="../../" class="nav-logo">&lt;miguel.dev /&gt;</a>
+    <ul class="nav-links">
+      <li><a href="../../#proyectos">← Volver al portfolio</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- CABECERA -->
+    <section class="case-header" id="inicio">
+      <p class="section-label">// caso de estudio</p>
+      <h1>LassMilMaravillas — Tienda online a medida</h1>
+      <div class="section-line"></div>
+      <p class="case-intro">
+        Tienda online para una marca de joyería y ropa personalizada. Proyecto completo hecho
+        por mí, como freelance con OndaDigital: desde los requisitos hasta el despliegue y el
+        mantenimiento.
+      </p>
+      <div class="hero-cta" style="justify-content:flex-start;animation:none;">
+        <a href="https://lassmilmaravillas.com" target="_blank" rel="noopener" class="btn-primary">Ver la tienda ↗</a>
+        <a href="../../#proyectos" class="btn-outline">← Volver a proyectos</a>
+      </div>
+
+      <div class="case-facts">
+        <div class="case-fact">
+          <span class="case-fact-label">Cliente</span>
+          <span class="case-fact-value">LassMilMaravillas (joyería y ropa personalizada)</span>
+        </div>
+        <div class="case-fact">
+          <span class="case-fact-label">Mi papel</span>
+          <span class="case-fact-value">Proyecto completo, en solitario</span>
+        </div>
+        <div class="case-fact">
+          <span class="case-fact-label">Estado</span>
+          <span class="case-fact-value">
+            <span class="progress-note"><span class="progress-dot"></span> Publicada · pagos en activación</span>
+          </span>
+        </div>
+        <div class="case-fact">
+          <span class="case-fact-label">Pruebas</span>
+          <span class="case-fact-value">+360 tests de backend · +300 de frontend</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. PROBLEMA -->
+    <section class="case-section" id="problema">
+      <p class="section-label reveal">// 01</p>
+      <h2 class="reveal">El problema</h2>
+      <p class="case-text reveal">
+        LassMilMaravillas es una marca de joyería y ropa personalizada, sobre todo chaquetas,
+        con unos 3.500 seguidores en Instagram (@lass_milmaravillas). Casi todo su público
+        llega desde Instagram, es decir, desde el móvil. Necesitaba una tienda propia que:
+      </p>
+      <ul class="case-list reveal" style="margin-top:0.8rem;">
+        <li>funcionara bien en el móvil y se viera bien al compartirla en Instagram y WhatsApp;</li>
+        <li>admitiera productos personalizados (texto de grabado, opciones e imagen) con un precio que cambia según lo que se elige;</li>
+        <li>le permitiera gestionar productos, fotos, pedidos y textos ella misma, desde el móvil.</li>
+      </ul>
+    </section>
+
+    <!-- 2. SOLUCIÓN -->
+    <section class="case-section" id="solucion">
+      <p class="section-label reveal">// 02</p>
+      <h2 class="reveal">La solución</h2>
+      <p class="case-text reveal">
+        Una tienda online a medida, pensada primero para el móvil, con dos partes: la tienda
+        que ven los clientes y un panel de administración para la clienta.
+      </p>
+
+      <div class="case-card reveal" style="margin-top:1.5rem;">
+        <h3>Tienda</h3>
+        <ul class="case-list">
+          <li>Portada con secciones de colores y foto.</li>
+          <li>Fichas con el precio al momento según las opciones elegidas, muestras de color, vista previa del grabado, plazo de preparación visible y fotos a pantalla completa con zoom.</li>
+          <li>Buscador, filtros y cesta.</li>
+          <li>Compra sin registro con pago en Stripe, y correos de confirmación y de envío.</li>
+        </ul>
+      </div>
+
+      <div class="case-card reveal">
+        <h3>Panel de administración, para que la clienta no dependa de mí</h3>
+        <ul class="case-list">
+          <li>Productos con sus opciones y sus fotos, que sube desde el móvil.</li>
+          <li>Secciones y subsecciones.</li>
+          <li>Pedidos y sus estados.</li>
+          <li>Textos de la web editables, incluidas las páginas legales.</li>
+          <li>Piezas favoritas, fotos con modelos y gestión de accesos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. ARQUITECTURA -->
+    <section class="case-section" id="arquitectura">
+      <p class="section-label reveal">// 03</p>
+      <h2 class="reveal">Arquitectura</h2>
+      <ul class="case-list reveal">
+        <li><strong>Monolito modular con arquitectura hexagonal.</strong> Un módulo por área de negocio (catálogo, pedidos, administración…), con el dominio en Java puro.</li>
+        <li><strong>Límites verificados.</strong> Un test de Spring Modulith comprueba que ningún módulo se salta los límites de otro.</li>
+        <li><strong>API First.</strong> Primero se define el contrato OpenAPI; de él se generan las interfaces del backend (openapi-generator) y el cliente HTTP del frontend (ng-openapi-gen).</li>
+        <li><strong>Frontend.</strong> Angular 22 con SSR, signals y Signal Forms, y Tailwind CSS 4.</li>
+        <li><strong>Datos.</strong> PostgreSQL 18 con migraciones Flyway. Las sesiones del panel se guardan en PostgreSQL con Spring Session JDBC.</li>
+        <li><strong>Fotos.</strong> Almacén compatible con S3 (Cloudflare R2); se procesan con libvips a WebP en tres anchos y se sirven con srcset.</li>
+        <li><strong>Correos de los pedidos.</strong> Envío por SMTP con una cola en PostgreSQL y reintentos.</li>
+      </ul>
+    </section>
+
+    <!-- 4. DECISIONES -->
+    <section class="case-section" id="decisiones">
+      <p class="section-label reveal">// 04</p>
+      <h2 class="reveal">Decisiones técnicas</h2>
+
+      <div class="case-card reveal">
+        <h3>Dinero en céntimos y precio calculado en el backend</h3>
+        <p class="case-text">
+          Todos los importes se guardan en céntimos con un tipo <strong>Dinero</strong>, y el
+          precio se calcula siempre en el backend: el navegador nunca decide cuánto se cobra y
+          se evitan errores de redondeo.
+        </p>
+      </div>
+
+      <div class="case-card reveal">
+        <h3>Productos personalizados</h3>
+        <p class="case-text">
+          La personalización (texto de grabado, opciones, imagen) se copia en la línea del
+          pedido, de modo que el pedido conserva lo que se compró aunque el producto cambie
+          después. Las piezas se apartan dentro de una transacción para no vender dos veces la
+          misma.
+        </p>
+      </div>
+
+      <div class="case-card reveal">
+        <h3>Pagos con Stripe</h3>
+        <p class="case-text">
+          Pago con Stripe Checkout. Los webhooks solo se aceptan con la firma verificada y se
+          procesan de forma idempotente: si Stripe repite un aviso, el pedido no se procesa dos
+          veces.
+        </p>
+      </div>
+
+      <div class="case-card reveal">
+        <h3>Seguridad</h3>
+        <ul class="case-list">
+          <li>Sesión con cookie (no JWT) y protección CSRF para la SPA.</li>
+          <li>Límite de intentos de acceso, cabeceras de seguridad y CSP estricta.</li>
+          <li>Webhook de Stripe protegido por su firma.</li>
+          <li>Servidor cerrado salvo a Cloudflare.</li>
+          <li>Clave de despliegue que solo puede ejecutar un script.</li>
+        </ul>
+      </div>
+
+      <div class="case-card reveal">
+        <h3>Pruebas con base de datos real</h3>
+        <p class="case-text">
+          Las pruebas de integración usan Testcontainers con PostgreSQL real (no H2), es decir,
+          la misma base de datos que producción.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. INFRAESTRUCTURA -->
+    <section class="case-section" id="infraestructura">
+      <p class="section-label reveal">// 05</p>
+      <h2 class="reveal">Infraestructura y despliegue</h2>
+      <ul class="case-list reveal">
+        <li>VPS Linux con Docker Compose y Caddy como proxy inverso.</li>
+        <li>Cloudflare para DNS, CDN y SSL en modo Full (strict).</li>
+        <li>Integración continua con GitHub Actions e imágenes en GitHub Container Registry (GHCR).</li>
+        <li>Entornos de preproducción y producción con bases de datos separadas.</li>
+        <li>La imagen Docker se construye una sola vez: se despliega sola en preproducción en cada push y pasa a producción con un botón que antes hace una copia de la base de datos.</li>
+        <li>Copias de seguridad diarias cifradas con restic.</li>
+      </ul>
+    </section>
+
+    <!-- 6. CALIDAD -->
+    <section class="case-section" id="calidad">
+      <p class="section-label reveal">// 06</p>
+      <h2 class="reveal">Calidad y pruebas</h2>
+      <ul class="case-list reveal">
+        <li><strong>Backend:</strong> JUnit 5, Mockito, AssertJ y Testcontainers con PostgreSQL real. Más de 360 tests.</li>
+        <li><strong>Frontend:</strong> tests de comportamiento con Vitest. Más de 300 tests.</li>
+        <li><strong>Arquitectura:</strong> test de Spring Modulith que verifica los límites entre módulos.</li>
+      </ul>
+    </section>
+
+    <!-- 7. RENDIMIENTO -->
+    <section class="case-section" id="rendimiento">
+      <p class="section-label reveal">// 07</p>
+      <h2 class="reveal">Rendimiento y difusión</h2>
+      <ul class="case-list reveal">
+        <li>Renderizado en servidor (SSR) para que las páginas carguen rápido.</li>
+        <li>Imágenes responsive en WebP.</li>
+        <li>Etiquetas Open Graph para que los enlaces se vean bien en Instagram y WhatsApp.</li>
+        <li>Colores que cumplen el contraste WCAG AA.</li>
+      </ul>
+    </section>
+
+    <!-- 8. RESULTADO -->
+    <section class="case-section" id="resultado">
+      <p class="section-label reveal">// 08</p>
+      <h2 class="reveal">Resultado</h2>
+      <p class="case-text reveal">
+        La tienda está publicada en
+        <a href="https://lassmilmaravillas.com" target="_blank" rel="noopener" class="project-link">lassmilmaravillas.com</a>
+        desde diciembre de 2026, con toda la parte técnica funcionando: catálogo, cesta,
+        compra, pagos con Stripe, correos y panel de administración. Los cobros reales se
+        activarán cuando la clienta complete su alta en Stripe y sus textos legales.
+      </p>
+      <p class="case-text reveal">
+        La clienta dispone de un panel para gestionar la tienda sin depender de mí, y yo me
+        encargo del mantenimiento.
+      </p>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="case-section" id="tecnologias">
+      <p class="section-label reveal">// stack</p>
+      <h2 class="reveal">Tecnologías</h2>
+      <div class="section-line reveal"></div>
+
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Backend</span>
+        <div class="tags">
+          <span class="tag">Java 25</span>
+          <span class="tag">Spring Boot 4.1</span>
+          <span class="tag">Spring Modulith</span>
+          <span class="tag">Maven</span>
+          <span class="tag">OpenAPI</span>
+          <span class="tag">openapi-generator</span>
+        </div>
+      </div>
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Frontend</span>
+        <div class="tags">
+          <span class="tag">Angular 22</span>
+          <span class="tag">SSR</span>
+          <span class="tag">Signals</span>
+          <span class="tag">Signal Forms</span>
+          <span class="tag">Tailwind CSS 4</span>
+          <span class="tag">ng-openapi-gen</span>
+        </div>
+      </div>
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Datos y archivos</span>
+        <div class="tags">
+          <span class="tag">PostgreSQL 18</span>
+          <span class="tag">Flyway</span>
+          <span class="tag">Spring Session JDBC</span>
+          <span class="tag">Cloudflare R2</span>
+          <span class="tag">libvips · WebP</span>
+        </div>
+      </div>
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Pagos y correo</span>
+        <div class="tags">
+          <span class="tag">Stripe Checkout</span>
+          <span class="tag">Webhooks</span>
+          <span class="tag">SMTP</span>
+        </div>
+      </div>
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Infraestructura</span>
+        <div class="tags">
+          <span class="tag">Linux</span>
+          <span class="tag">Docker Compose</span>
+          <span class="tag">Caddy</span>
+          <span class="tag">Cloudflare</span>
+          <span class="tag">GitHub Actions</span>
+          <span class="tag">GHCR</span>
+          <span class="tag">restic</span>
+        </div>
+      </div>
+      <div class="case-tech-group reveal">
+        <span class="case-fact-label">Pruebas</span>
+        <div class="tags">
+          <span class="tag">JUnit 5</span>
+          <span class="tag">Mockito</span>
+          <span class="tag">AssertJ</span>
+          <span class="tag">Testcontainers</span>
+          <span class="tag">Vitest</span>
+        </div>
+      </div>
+
+      <div class="hero-cta" style="justify-content:flex-start;margin-top:2.5rem;animation:none;">
+        <a href="https://lassmilmaravillas.com" target="_blank" rel="noopener" class="btn-primary">Ver la tienda ↗</a>
+        <a href="../../#contacto" class="btn-outline">Contactar</a>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#inicio" class="scroll-top" aria-label="Volver arriba">↑</a>
+
+  <footer>
+    <p>Diseñado y construido por <span>Miguel López</span> · 2026 · Todos los derechos reservados</p>
+  </footer>
+
+  <script src="../../js/script.js" defer></script>
+
+</body>
+</html>
